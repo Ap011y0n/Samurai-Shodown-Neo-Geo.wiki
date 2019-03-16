@@ -8,5 +8,5 @@ These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion 
 
 ## Index:
 ## Team Photo:
-
+/Assets/Team Photo/
 ## Team members:
