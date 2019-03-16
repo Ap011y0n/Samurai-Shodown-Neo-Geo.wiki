@@ -14,15 +14,15 @@ Samurai Shodown difered in it's fast paced combat, more focused on speed and tim
 These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion that greatly improved the user experience and the espectacularity of each fight, and it's great effects and violence, settled an important saga in videogames history with 11 games that follow the main line, 3 Spin-Offs, and a new game that will come out in 2019
 
 ## Index:
-2. [General Analysis](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.General-Analysis)
+1. [General Analysis](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.General-Analysis)
 
-3. [Design](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-Design)
+2. [Design](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-Design)
 
-4. [UI](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-UI)
+3. [UI](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-UI)
 
-5. [Audio](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Audio)
+4. [Audio](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Audio)
 
-6. [Art](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/6.-Art)
+5. [Art](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/6.-Art)
 ## Team Photo:
 ![](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/blob/master/Assets/Team%20Photo/20190315_120720(0).jpg)
 ## Team members:
