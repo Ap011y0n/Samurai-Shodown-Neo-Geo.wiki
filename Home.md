@@ -10,3 +10,8 @@ These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion 
 ## Team Photo:
 ![](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/blob/master/Assets/Team%20Photo/20190315_120720(0).jpg)
 ## Team members:
+·Pol Galan: 
+
+·Albert Garcia:
+
+·Pol Juan: 
