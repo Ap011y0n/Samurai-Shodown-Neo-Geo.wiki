@@ -12,6 +12,6 @@ These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion 
 ## Team members:
 · Pol Galan: 
 
-· Albert Garcia:
+· Albert Garcia: [Ap011y0n](https://github.com/Ap011y0n)
 
 · Pol Juan: 
