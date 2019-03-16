@@ -6,6 +6,6 @@ Samurai Shodown, known as Samurai Spirits is a fighting game developed and publi
 Samurai Shodown difered in it's fast paced combat, more focused on speed and timing than hard to chain combos, and in it's setting, which happens in the late 18th century. This game also included a refined version of the camera zoom first found in Art of Fighting, and a weapon system for it's fighters.
 These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion that greatly improved the user experience and the espectacularity of each fight, and it's great effects and violence, settled an important saga in videogames history with 11 games that follow the main line, 3 Spin-Offs, and a new game that will come out in 2019
 
-##Index:
+## Index:
 ## Team Photo:
-##Team members:
+## Team members:
