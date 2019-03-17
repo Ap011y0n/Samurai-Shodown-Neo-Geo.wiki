@@ -1,3 +1,5 @@
+[Home](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki)
+
 [1. General Analysis](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis)
 * [1. 1 Genre](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-1-genre)
 * [1. 2 Similar Games](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-2-similar-games)
