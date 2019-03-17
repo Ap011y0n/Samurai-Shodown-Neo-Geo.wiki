@@ -26,12 +26,12 @@ These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion 
 3.[UI](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI)
 
 4. [Audio](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio)
-   *[Soundtrack](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#41-soundtrack)
-   *[SFX](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#42-sfx)
-      **[Characters](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#421-characters)
-      **[History](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#422-history)
-      **[Stages SFX](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#423-stages-fx)
-      **[Title, Menu & Map](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#424-title-menu--map)
+   * [Soundtrack](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#41-soundtrack)
+   * [SFX](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#42-sfx)
+      ** [Characters](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#421-characters)
+      ** [History](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#422-history)
+      ** [Stages SFX](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#423-stages-fx)
+      ** [Title, Menu & Map](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#424-title-menu--map)
 
 5. [Art](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art)
 ## Team Photo:
