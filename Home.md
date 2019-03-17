@@ -13,9 +13,9 @@ Samurai Shodown difered in it's fast paced combat, more focused on speed and tim
 These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion that greatly improved the user experience and the espectacularity of each fight, and it's great effects and violence, settled an important saga in videogames history with 11 games that follow the main line, 3 Spin-Offs, and a new game that will come out in 2019
 
 ## Index:
-* 1. [General Analysis](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis)
-   * 1.1. [Genre](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-1-genre)
-   * 1.2. [Similar Games](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-2-similar-games)
+1. [General Analysis](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis)
+   1.1. [Genre](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-1-genre)
+   1.2. [Similar Games](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-2-similar-games)
    * 1.3. [Market Positioning](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-3-market-positioning)
    * 1.4. [Technical Profile](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#14-technical-profile)
    * 1.5. [History of the Game](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-5-history-of-the-game)
