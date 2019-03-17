@@ -14,14 +14,14 @@ These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion 
 
 ## Index:
 
-1. [General Analysis](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis)
+[1. General Analysis](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis)
 * [1. 1 Genre](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-1-genre)
 * [1. 2 Similar Games](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-2-similar-games)
 * [1. 3 Market Positioning](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-3-market-positioning)
 * [1. 4  Technical Profile](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-4-technical-profile)
 * [1. 5 History of the Game](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-5-history-of-the-game)
 
-2. [Design](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design)
+[2. Design](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design)
 * [2. 1 Narrative structure](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-1-narrative-structure)
   * [2. 1. 1  Characters](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-1-1-characters)
 * [2. 2 Analysis of difficulty and story progression](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-2-analysis-of-difficulty-and-story-progression)
@@ -44,7 +44,7 @@ These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion 
   * [2. 6. 11 Haohmaru](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-6-11-haohmaru)
   * [2. 6. 12 Tam Tam](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-6-12-tam-tam)
 
-3.[UI](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI)
+[3. UI](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI)
 * [3. 1 In-Game HUD](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI#3-1-in-game-hud)
   * [3. 1. 1 Attract Mode](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI#3-1-1-attract-mode)
   * [3. 1. 2 Menu](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI#3-1-2-menu)
@@ -59,21 +59,22 @@ These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion 
 
   * [3. 3. 1 Typography & text boxes](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI#3-3-1-typography--text-boxes)
 
-4. [Audio](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio)
-* 4.1. [Soundtrack](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#41-soundtrack)
-* 4.2. [SFX](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#42-sfx)
-  * 4.2.1. [Characters](4.2.1. Characters](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#421-characters)
-  * 4.2.2. [History](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio/_edit#422-history)
-  * 4.2.3. [Stages SFX](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio/_edit#423-stages-fx)
-  * 4.2.4. [Title, Menu & Map](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio/_edit#424-title-menu--map)
+[4. Audio](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio)
+* [4.1. Soundtrack](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#41-soundtrack)
+* [4.2. SFX](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#42-sfx)
+  [* 4.2.1. Characters](4.2.1. Characters](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#421-characters)
+  [* 4.2.2. History](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio/_edit#422-history)
+  [* 4.2.3. Stages SFX](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio/_edit#423-stages-fx)
+  [* 4.2.4. Title, Menu & Map](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio/_edit#424-title-menu--map)
 
-5. [Art](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art)
+[5. Art](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art)
 * [5. 1 Art mood](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art)
 * [5. 2 Concept Art](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-2-concept-art)
 * [5. 3 Character Design](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-3-character-design)
 * [5. 4 Sprites](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-4-sprites)
   * [5. 4. 1 Level art](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-4-1-level-art)
   * [5. 4. 2 Spriteseets](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-4-2)
+[6. References](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/6.-References)
 
 ## Team Photo:
 ![](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/blob/master/Assets/Team%20Photo/20190315_120720(0).jpg)
