@@ -13,24 +13,24 @@ Samurai Shodown difered in it's fast paced combat, more focused on speed and tim
 These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion that greatly improved the user experience and the espectacularity of each fight, and it's great effects and violence, settled an important saga in videogames history with 11 games that follow the main line, 3 Spin-Offs, and a new game that will come out in 2019
 
 ## Index:
-1. [General Analysis](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis)
-   * 1.1[Genre](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-1-genre)
-   * 1.2[Similar Games](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-2-similar-games)
-   * 1.3[Market Positioning](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-3-market-positioning)
-   * 1.4[Technical Profile](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#14-technical-profile)
-   * 1.5[History of the Game](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-5-history-of-the-game)
+* 1. [General Analysis](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis)
+   * 1.1 [Genre](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-1-genre)
+   * 1.2 [Similar Games](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-2-similar-games)
+   * 1.3 [Market Positioning](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-3-market-positioning)
+   * 1.4 [Technical Profile](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#14-technical-profile)
+   * 1.5 [History of the Game](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-5-history-of-the-game)
 
 2. [Design](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design)
 
 3.[UI](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI)
 
-4. [Audio](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio)
-   * [Soundtrack](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#41-soundtrack)
-   * [SFX](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#42-sfx)
-      * [Characters](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#421-characters)
-      * [History](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#422-history)
-      * [Stages SFX](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#423-stages-fx)
-      * [Title, Menu & Map](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#424-title-menu--map)
+* 4. [Audio](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio)
+   * 4.1. [Soundtrack](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#41-soundtrack)
+   * 4.2. [SFX](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#42-sfx)
+      * 4.2.1. [Characters](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#421-characters)
+      * 4.2.2. [History](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#422-history)
+      * 4.2.3. [Stages SFX](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#423-stages-fx)
+      * 4.2.4. [Title, Menu & Map](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/4.-Audio#424-title-menu--map)
 
 5. [Art](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art)
 ## Team Photo:
