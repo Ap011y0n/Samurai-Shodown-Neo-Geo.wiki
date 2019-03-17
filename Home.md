@@ -73,7 +73,7 @@ These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion 
 * [5. 3 Character Design](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-3-character-design)
 * [5. 4 Sprites](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-4-sprites)
   * [5. 4. 1 Level art](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-4-1-level-art)
-  * [5. 4. 2 Spriteseets](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-4-2)
+  * [5. 4. 2 Spriteseets](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-4-2--spritesheets)
 
 [6. References](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/6.-References)
 
