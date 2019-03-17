@@ -42,4 +42,4 @@ These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion 
 
 · Pol Juan: [Sauko22](https://github.com/Sauko22)
 
-`We are not the owners of all the images of this wiki. All the information about Samurai Shodown and the specified hardware is property of SNK Corporation, but can be used for non-commercial projects.`
+>We are not the owners of all the images of this wiki. All the information about Samurai Shodown and the specified hardware is property of SNK Corporation, but can be used for non-commercial projects.
