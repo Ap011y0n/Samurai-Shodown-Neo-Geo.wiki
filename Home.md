@@ -14,11 +14,11 @@ These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion 
 
 ## Index:
 1. [General Analysis](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis)
-   *[Genre](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-1-genre)
-   *[Similar Games](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-2-similar-games)
-   *[Market Positioning](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-3-market-positioning)
-   *[Technical Profile](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#14-technical-profile)
-   *[History of the Game](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-5-history-of-the-game)
+   * [Genre](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-1-genre)
+   * [Similar Games](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-2-similar-games)
+   * [Market Positioning](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-3-market-positioning)
+   * [Technical Profile](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#14-technical-profile)
+   * [History of the Game](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/1.-General-Analysis#1-5-history-of-the-game)
 
 2. [Design](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design)
    2.1. 
