@@ -58,4 +58,5 @@
 * [5. 4 Sprites](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-4-sprites)
   * [5. 4. 1 Level art](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-4-1-level-art)
   * [5. 4. 2 Spriteseets](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/5.-Art#5-4-2)
+
 [6. References](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/6.-References)
