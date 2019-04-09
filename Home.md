@@ -56,7 +56,6 @@ These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion 
   * [3. 1. 7 Defeat Screen](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI#3-1-7-defeat-screen)
   * [3. 1. 8 Amakusa cinematics](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI#3-1-8-amakusa-cinematics)
   * [3. 1. 9 Endgame](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI#3-1-9-endgame)
-  * [3. 1. 9 Endgame](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI#3-1-9-endgame)
   * [3. 1. 10 Credits](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI#3-1-10-credits)
 * [3. 2 Analysis of the HUD](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI#3-2-analysis-of-the-hud)
 * [3. 3 Spritesheet of all UI elements](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/3.-UI#3-3-spritesheet-of-all-ui-elements)
