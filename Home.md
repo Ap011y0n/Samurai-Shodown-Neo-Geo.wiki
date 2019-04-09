@@ -30,7 +30,7 @@ These feats, combined with it's beautiful graphics (Pixel Art), the Slow Motion 
 * [2. 3 Endings](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-3-endings)
 * [2. 4 Extra characters and items](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-4-extra-characters-and-items)
 * [2. 5 Gameplay](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-5-gameplay)
-[2. 6 Collision Layout](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-6-collision-layout)
+* [2. 6 Collision Layout](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-6-collision-layout)
   * [2. 6. 1 Nakoruru](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-6-1-nakoruru)
   * [2. 6. 2 Wan Fu](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-6-2-wan-fu)
   * [2. 5. 3 Earthquake](https://github.com/Ap011y0n/Samurai-Shodown-Neo-Geo/wiki/2.-Design#2-5-3-earthquake)
